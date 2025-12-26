@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        #parent{
+            border:1px solid white;
+            display: grid;
+            /* grid-template-columns: 10px 50px 60px; */
+            /* grid-template-columns: 1fr 1fr 3fr; */
+            /* grid-template-columns: 50px 100px; */ 
+         /*grid-template-columns: minmax(auto, 50%);*/ 
+             /* grid-template-columns: repeat(5, 1fr); */ 
+            grid-template-rows: minmax(100px, auto); 
+            /* grid-template-rows: repeat(4, 100px); */ 
+             /* grid-template-columns: repeat(4, 100px); */ 
+        }
+        #child{
+            border:1px solid blueviolet;
+            front-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="child">A</div>
+        <div id="child">B</div>
+        <div id="child">C</div>
+        <div id="child">D</div>
+        <div id="child">E</div>
+        <div id="child">F</div>
+    </div>
+</body>
+</html>
